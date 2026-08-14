@@ -26,18 +26,23 @@ const C = {
 const SKILLS = {
   Frontend: ["Next.js", "Nuxt.js", "React.js", "Vue.js", "Angular.js", "TypeScript", "JavaScript", "Tailwind CSS", "Alpine.js"],
   Backend: ["Node.js", "Nest.js", "Express.js", "PHP", "Laravel", "Symfony", "Python", "Django"],
-  "AI & Agents": ["Claude", "Anthropic API", "AI / LLMs", "AI Agents", "Subagents", "Cursor", "API Integrations", "Prompt Engineering", "n8n"],
+  "AI & Agents": ["OpenAI API", "Claude", "Anthropic API", "AI / LLMs", "AI Agents", "Subagents", "RAG", "Mastra", "OpenRouter", "Cursor", "Prompt Engineering", "n8n"],
   "Data & APIs": ["PostgreSQL", "MySQL", "MongoDB", "REST APIs", "Prisma", "Postman"],
   "Infra & Tools": ["Docker", "Git", "CI/CD", "Bitbucket", "WordPress", "Prismic CMS", "Typo3"],
   Leadership: ["Tech Team Lead", "Scrum Master", "Code Reviews", "Sprint Planning", "Mentoring", "AI Integration", "AI Automation", "Agile / Scrum"],
 };
 
 const EXPERIENCE = [
-  { company: "Ringana", role: "Full Stack Engineer", period: "Sep 2025 – Present", location: "Austria · Full Remote", color: C.cyan, points: ["End-to-end feature ownership across two product teams", "Led legacy PHP → modern stack migrations", "Rebuilt frontends: Nuxt.js, Next.js, Vue.js, WordPress", "TypeScript, PHP, Docker · Agile with Git & Bitbucket"] },
-  { company: "the eksperts", role: "Full Stack Engineer & Tech Team Lead", period: "Mar 2023 – Sep 2025", location: "Switzerland · Remote", color: C.green, points: ["Led technical team 2+ years while staying fully hands-on", "Architected REST APIs powering high-traffic client platforms", "Ran sprint planning, backlog, daily standups", "Established code reviews that cut production incidents significantly"] },
-  { company: "StarLabs", role: "Full Stack Engineer", period: "2021 – 2023", location: "Kosovo", color: C.cyan, points: ["Built high-performance apps for multiple clients concurrently", "Introduced code reviews that reduced bugs significantly", "WCAG accessibility compliance across all products", "Daily Agile standups, Git workflows, designer & QA collaboration"] },
-  { company: "MakerMinds GmbH", role: "Full Stack Engineer & Project Leader", period: "2019 – 2021", location: "Germany · Remote", color: C.green, points: ["Delivered 7 full-stack applications from scratch", "Trained 80+ students in Full Stack Web Development: HTML, CSS, JS, Node.js, React, APIs, databases", "Mentored interns through live projects, and several progressed into junior engineer roles", "Set technical direction, worked directly with stakeholders on delivery"] },
-  { company: "SignSoft", role: "Full Stack Engineer & Project Manager", period: "2018 – 2019", location: "Germany & Kosovo", color: C.cyan, points: ["Built production apps: React, Vue, Angular, Node, Laravel", "Increased user engagement by 60%", "EEA-compliant websites built to EU data protection standards", "API testing with Postman, direct client communication"] },
+  { company: "Sandan AI", role: "Senior Full Stack Engineer & Tech Lead · AI Engineer", period: "Jul 2026 – Present", location: "Dubai, UAE · Remote", color: C.cyan, points: ["AI product direction for enterprise clients across Europe and the Middle East", "Multi-model LLM orchestration, AI agents, production guardrails and audit trails", "Architecture, sprint planning, hands-on engineering"] },
+  { company: "Bison Studio", role: "Tech Lead", period: "Sep 2026 · Signed contract", location: "Malta · Remote", color: C.green, points: ["Technical leadership for an award-winning digital agency", "Clients include Corinthia, RE/MAX and Mercury Towers", "TypeScript, React, Next.js, Node.js, PHP, WordPress"] },
+  { company: "InForm Fitnessclub AG", role: "Full Stack Engineer · SaaS Project", period: "Aug 2026 – Present", location: "Pratteln, Switzerland · Remote", color: C.cyan, points: ["Multi-tenant SaaS gym management platform, replacing Magicline", "Integrations: Gantner access control, Worldline/Saferpay, eBill, TWINT", "Full-stack ownership from database through API to frontend"] },
+  { company: "the eksperts", role: "Full Stack Engineer & Tech Team Lead → B2B Consultant", period: "Mar 2023 – Present", location: "St. Gallen, Switzerland · Remote", color: C.green, points: ["Employed Mar 2023 – Sep 2025, independent B2B retainer since Dec 2025", "Led a team of 8 engineers: architecture, code review, sprint planning", "Delivered ip3-crm.ch and ballenberg.ch, plus high-traffic REST APIs"] },
+  { company: "MrBurger s.r.o.", role: "Full Stack Developer", period: "2025 – Present", location: "Prague, Czech Republic · Remote", color: C.cyan, points: ["Delivered the website, POS system and check-in/check-out", "Loyalito loyalty platform: multi-tenant, rewards, push notifications", "Multilingual QR menu (CS/EN) with allergen labelling"] },
+  { company: "Ringana", role: "Full Stack Engineer", period: "Sep 2025 – Aug 2026", location: "via Smart Developers · Austria · Remote", color: C.green, points: ["Full frontend rebuild and legacy migration in a 20-person cross-functional team", "Production AI features: chatbots, AI agents, Figma-to-UI generation", "Nuxt.js, Next.js, Vue.js, React.js, PHP, TypeScript, Docker"] },
+  { company: "StarLabs", role: "Full Stack Engineer", period: "Jan 2021 – Mar 2023", location: "Kosovo · Hybrid", color: C.cyan, points: ["High-performance web apps: Vue.js, React.js, Angular.js, Node.js, PHP", "End-to-end delivery across multiple concurrent projects", "WCAG-compliant interfaces and code review standards"] },
+  { company: "MakerMinds GmbH", role: "Full Stack Engineer & Instructor", period: "2019 – 2021", location: "Germany · Remote", color: C.green, points: ["Delivered 7 full-stack applications from scratch", "Designed and ran the Full Stack training programme: 120+ students", "Mentored juniors into engineering roles"] },
+  { company: "SignSoft", role: "Full Stack Engineer & Project Manager", period: "May 2018 – Jun 2019", location: "Germany & Kosovo · Hybrid", color: C.cyan, points: ["React, Vue, Angular with Node.js, Laravel, Symfony, MongoDB", "Redesigned frontends, increasing user engagement by 60%", "EEA-compliant websites meeting EU data protection rules"] },
+  { company: "Alkos", role: "WordPress & PHP Developer", period: "Jan 2017 – May 2018", location: "Kosovo · On-site", color: C.green, points: ["Custom WordPress themes, plugins and PHP e-commerce solutions", "Secure login system and automated backups", "MySQL database management"] },
 ];
 
 /* Featured case studies — the "how I work" proof. */
@@ -47,7 +52,7 @@ const CASE_STUDIES = [
     client: "Client project · German-speaking market",
     category: "SaaS · CRM",
     img: "/shots/ip3-crm.jpg",
-    url: "https://crm-frontend-xi-three.vercel.app/login",
+    url: "https://ip3-crm.ch/",
     context:
       "A German-speaking business had outgrown its mix of spreadsheets and off-the-shelf tools. They wanted one CRM built around how they actually work, and they wanted to own it outright.",
     role: "Sole engineer. I scoped it, built it, and delivered it.",
@@ -73,7 +78,7 @@ const CASE_STUDIES = [
     client: "Client project",
     category: "SaaS",
     img: "/shots/loyalito.jpg",
-    url: "https://layoutynextjs.vercel.app",
+    url: "https://www.loyalito.space/",
     context:
       "Loyalito is a loyalty and rewards platform. Businesses run their own points programmes on it and stay in touch with their customers.",
     role: "Engineer on the core product features.",
@@ -179,10 +184,10 @@ const PROJECTS = [
   // ── Freelance / independent (live, with screenshots) ──────────────────────
   { title: "Erblin3 · Fashion E-Commerce", client: "Personal · Client Project", desc: "Full WooCommerce fashion e-commerce for a luxury clothing brand, with 15+ collections (Bridal, VIVIDÉRA, DOMINA, Perla di Fuoco…), worldwide free shipping, product catalogue, cart, account system, and a video-led homepage. Live and selling.", stack: ["WordPress", "WooCommerce", "PHP", "Elementor"], featured: false, category: "E-Commerce", url: "https://erblin3.com", img: "/shots/erblin3.jpg" },
   { title: "MrBurger · QR Code Menu", client: "Personal · Client Project", desc: "Digital QR scan menu for Prague restaurant MrBurger Holešovice, part of the B&C restaurant ecosystem. Multilingual (CS/EN), full menu with allergen labelling, food photography, and mobile-first design. Scanned daily by guests.", stack: ["Next.js", "Tailwind CSS", "Vercel"], featured: false, category: "Website", url: "https://mrburgermenu.vercel.app", img: "/shots/mrburger.jpg" },
-  { title: "Loyalito Platform", client: "Personal · Client Project", desc: "Business loyalty & rewards SaaS with a secure business dashboard, client sign-in, points engine, and multi-tenant architecture. Dark-themed production app, live and in active use.", stack: ["Next.js", "Node.js", "PostgreSQL"], featured: false, cased: true, category: "SaaS", url: "https://layoutynextjs.vercel.app", img: "/shots/loyalito.jpg" },
+  { title: "Loyalito Platform", client: "Personal · Client Project", desc: "Business loyalty & rewards SaaS with a secure business dashboard, client sign-in, points engine, and multi-tenant architecture. Dark-themed production app, live and in active use.", stack: ["Next.js", "Node.js", "PostgreSQL"], featured: false, cased: true, category: "SaaS", url: "https://www.loyalito.space/", img: "/shots/loyalito.jpg" },
   { title: "Gazeta Demos", client: "Personal · Client Project", desc: "Albanian-language news portal with a full editorial CMS: breaking news, categories, live search, and ad integration. Live platform serving Kosovo readership daily.", stack: ["WordPress", "PHP", "MySQL"], featured: false, category: "Media", url: "https://gazetademos.com", img: "/shots/gazeta-demos.jpg" },
   { title: "Virton Invest · River Residence", client: "Personal · Client Project", desc: "Real estate investment platform showcasing a luxury riverside development: listings, investment calculator, inquiry system.", stack: ["Next.js", "Node.js", "PostgreSQL"], featured: false, category: "Real Estate", url: null, img: null },
-  { title: "IP3 CRM System", client: "Personal · Client Project", desc: "Full custom CRM built for the German-speaking market: customer lifecycle management, pipeline tracking, reporting dashboard, role-based access control, and password recovery flow. Live and in active use.", stack: ["React.js", "Nest.js", "PostgreSQL"], featured: false, cased: true, category: "SaaS", url: "https://crm-frontend-xi-three.vercel.app/login", img: "/shots/ip3-crm.jpg" },
+  { title: "IP3 CRM System", client: "Personal · Client Project", desc: "Full custom CRM built for the German-speaking market: customer lifecycle management, pipeline tracking, reporting dashboard, role-based access control, and password recovery flow. Live and in active use.", stack: ["React.js", "Nest.js", "PostgreSQL"], featured: false, cased: true, category: "SaaS", url: "https://ip3-crm.ch/", img: "/shots/ip3-crm.jpg" },
   { title: "B&C · Be Brave and Creative", client: "Personal · Client Project", desc: "Brand website for the Prague F&B company behind MrBurger and Pizzaiolo: company identity, concept presentation for both restaurant brands, and contact. Part of a 3-site delivery for one client.", stack: ["Next.js", "Tailwind CSS"], featured: false, category: "Branding", url: "https://www.by-bc.com", img: "/shots/bc.jpg" },
   { title: "Muha Investments", client: "Personal · Client Project", desc: "Business website for a transport & property development company in Blantyre, Malawi: passenger transport, goods logistics, and property development. Live in Africa.", stack: ["Next.js", "Tailwind CSS", "Node.js"], featured: false, category: "Website", url: "https://www.muha-investments.com", img: "/shots/muha.jpg" },
   { title: "Idon Inžinering", client: "Personal · Client Project", desc: "Slovenian engineering & construction company website with 20+ years of experience, service pages, project gallery, and lead generation. Built in Slovenian.", stack: ["WordPress", "PHP", "Elementor"], featured: false, category: "Website", url: "https://idon.si", img: "/shots/idon.jpg" },
@@ -193,7 +198,7 @@ const PROJECTS = [
 
 /* ─── ABOUT / LANGUAGES ─────────────────────────────────────────────────── */
 const ABOUT_PARAS = [
-  "I'm Edita. An independent full stack engineer and IT consultant based in Podujevë, Kosovo, working with B2B clients across Kosovo, Austria, Malta, Africa, Switzerland, and Prague (Czechia).",
+  "I'm Edita. An independent full stack engineer, tech lead and IT consultant based in Podujevë, Kosovo, working with B2B clients across Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE, and Africa.",
   "I write code every day, and I work closely with each client's team through dailies, sprint planning, code reviews and workshops. I collaborate with designers, product owners, QA and DevOps, help test tickets before they're merged, and keep an eye on hotfixes through releases, while running my own independent practice. Most of it is remote, and I'm open to relocating if a client needs me on-site.",
   "I work hard, and I do it honestly. I take a project from the first line of code to the day it goes live, and I own it the whole way. I care where I put that work, so I'm picky about the teams I say yes to.",
 ];
@@ -210,7 +215,7 @@ const BRINGS = [
 /* Playful reputation tags the team gave her. */
 const KNOWN_AS = ["The Pixel-Perfect Lady", "The Energy", "The Reminder"];
 
-const WORKS_ACROSS = ["Kosovo", "Germany", "Switzerland", "Austria", "Czechia", "Slovenia", "France", "Netherlands", "South Africa"];
+const WORKS_ACROSS = ["Kosovo", "Germany", "Switzerland", "Austria", "Czechia", "Malta", "UAE", "Africa"];
 
 const LANGUAGES = [
   { name: "Albanian", level: "Native" },
@@ -228,7 +233,7 @@ const SERVICES = [
   {
     n: "02",
     title: "Tech leadership for your team",
-    desc: "I lead and mentor the developers, run code reviews, set the standards, and keep delivery moving. I've trained 80+ developers and helped juniors grow into stronger engineers.",
+    desc: "I lead and mentor the developers, run code reviews, set the standards, and keep delivery moving. I've trained 120+ developers and helped juniors grow into stronger engineers.",
     tags: ["Code review", "Mentoring", "Agile / Scrum"],
   },
   {
@@ -249,8 +254,15 @@ const PROCESS = [
 const COURSES = ["Arra Academy", "Probit Academy"];
 
 /* ─── CURRENTLY BUILDING — Edita updates this list + the date ───────────── */
-const NOW_UPDATED = "June 2026";
+const NOW_UPDATED = "August 2026";
 const BUILDING = [
+  {
+    title: "Sandan AI · CRM Hub",
+    tag: "AI · Client Project",
+    status: "In progress",
+    desc: "An AI-powered internal hub for a consumer brand's CRM team. It takes a newsletter from the first brief all the way to a market-ready send: AI-assisted copy, design pulled straight from Figma, translation across every market they ship to, compliance guardrails so nothing goes out that shouldn't, and an audit trail behind all of it. I'm leading it as tech lead and AI engineer.",
+    highlight: true,
+  },
   {
     title: "GTM Automation",
     tag: "GTM · Platform",
@@ -280,7 +292,7 @@ const BUILDING = [
 
 /* ─── FAQ ───────────────────────────────────────────────────────────────── */
 const FAQS = [
-  { q: "Do you work remotely?", a: "Yes. I work remotely day to day, and I'm open to relocating if a client needs me on-site. I already work with B2B clients across Kosovo, Austria, Switzerland, Malta, Africa, and Czechia." },
+  { q: "Do you work remotely?", a: "Yes. I work remotely day to day, and I'm open to relocating if a client needs me on-site. I already work with B2B clients across Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE, and Africa." },
   { q: "How do you usually work with teams?", a: "On contract, embedded in the team, either building hands-on as a full-stack engineer or leading as a tech lead. I take on a few teams at a time so each one gets real attention." },
   { q: "What's your stack?", a: "React and Next.js, Vue and Nuxt, Node and Nest.js, PostgreSQL, TypeScript, Docker. I'm comfortable picking up your stack too. The principles carry over." },
   { q: "Are you available right now?", a: "I'm open to both: a full-time role (remote, or relocating if it's the right fit) and a few select contract projects. The fastest way to find out if we're a fit is to book a short call." },
@@ -330,10 +342,10 @@ const NOTES = [
 ];
 
 /* ─── CONTACT / IDENTITY CONSTANTS ──────────────────────────────────────── */
-const CV_URL = "/Edita-Latifi-CV.pdf";
+const CV_URL = "/Edita-Latifi-Sheqiri-CV.pdf";
 const EMAIL = "editalatifi1996@gmail.com";
 const PHONE = "+383 49 178 050";
-const LINKEDIN = "https://www.linkedin.com/in/edita-latifi";
+const LINKEDIN = "https://www.linkedin.com/in/edita-latifi-sheqiri";
 const GITHUB = "https://github.com/EditaLatifi";
 const GITHUB_REPO = "https://github.com/EditaLatifi/editadev";
 const CALENDLY = "https://calendly.com/editalatifi1996/30min";
@@ -342,7 +354,7 @@ const scrollToId = (id) => document.getElementById(id)?.scrollIntoView({ behavio
 const downloadCV = () => {
   const a = document.createElement("a");
   a.href = CV_URL;
-  a.download = "Edita-Latifi-CV.pdf";
+  a.download = "Edita-Latifi-Sheqiri-CV.pdf";
   document.body.appendChild(a);
   a.click();
   a.remove();
@@ -350,9 +362,9 @@ const downloadCV = () => {
 
 const STATS = [
   { n: 8, suffix: "+", label: "Years Experience" },
-  { n: 20, suffix: "+", label: "Apps Delivered" },
-  { n: 9, suffix: "+", label: "Countries" },
-  { n: 80, suffix: "+", label: "Developers Trained" },
+  { n: 25, suffix: "+", label: "Apps Delivered" },
+  { n: 8, suffix: "+", label: "Countries" },
+  { n: 120, suffix: "+", label: "Developers Trained" },
 ];
 
 const COMMANDS = [
@@ -362,6 +374,7 @@ const COMMANDS = [
   { id: "stack", label: "Go to Tech Stack", hint: "section", action: () => scrollToId("stack") },
   { id: "experience", label: "Go to Experience", hint: "section", action: () => scrollToId("experience") },
   { id: "projects", label: "Go to Projects", hint: "section", action: () => scrollToId("projects") },
+  { id: "references", label: "Go to References", hint: "section", action: () => scrollToId("references") },
   { id: "writing", label: "Go to Writing", hint: "section", action: () => scrollToId("writing") },
   { id: "faq", label: "Go to FAQ", hint: "section", action: () => scrollToId("faq") },
   { id: "contact", label: "Go to Contact", hint: "section", action: () => scrollToId("contact") },
@@ -581,9 +594,9 @@ function ParticleCanvas({ explode, onExplodeDone, reduced }) {
 /* ─── TERMINAL (intro gate — skippable) ─────────────────────────────────── */
 const BOOT = [
   { t: "INITIALISING...", d: 0, c: C.textMuted },
-  { t: "LOADING PROFILE: EDITA_SHEQIRI.DAT", d: 450, c: C.cyan },
+  { t: "LOADING PROFILE: EDITA_LATIFI_SHEQIRI.DAT", d: 450, c: C.cyan },
   { t: "STACK: FULL STACK + TECH LEAD · VERIFIED", d: 950, c: C.green },
-  { t: "RECORD: 8+ YEARS · 9+ COUNTRIES · 20+ APPS", d: 1450, c: C.green },
+  { t: "RECORD: 8+ YEARS · 8+ COUNTRIES · 25+ APPS", d: 1450, c: C.green },
   { t: "▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%", d: 2000, c: C.cyan },
   { t: "READY.", d: 2500, c: C.textPrimary },
 ];
@@ -653,7 +666,7 @@ function Nav({ onOpenPalette }) {
       <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top" style={{ background: "none", border: "none", cursor: "pointer", fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1.1rem", letterSpacing: ".05em", color: C.textPrimary }}>ES<span style={{ color: C.cyan }}>.</span></button>
       <div style={{ display: "flex", gap: "clamp(1rem,3vw,2rem)", alignItems: "center" }}>
         <div className="nav-links" style={{ display: "flex", gap: "clamp(1rem,3vw,2rem)", alignItems: "center" }}>
-          {["About", "Now", "Services", "Experience", "Projects", "Writing", "Contact"].map((s) => (
+          {["About", "Now", "Services", "Experience", "Projects", "References", "Contact"].map((s) => (
             <button key={s} onClick={() => scrollToId(s.toLowerCase())}
               style={{ color: C.textMuted, background: "none", border: "none", fontFamily: "'DM Mono',monospace", fontSize: ".72rem", letterSpacing: ".12em", textTransform: "uppercase", transition: "color .2s", cursor: "pointer" }}
               onMouseEnter={(e) => (e.target.style.color = C.cyan)}
@@ -726,21 +739,21 @@ function Hero({ ready }) {
       <div style={{ position: "relative", marginBottom: "2rem", opacity: vis ? 1 : 0, transform: vis ? "none" : "scale(.9)", transition: "all .9s cubic-bezier(.16,1,.3,1) .05s" }}>
         <h1 aria-hidden="true" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", WebkitTextStroke: `1px ${C.cyan}1a`, color: "transparent", position: "absolute", inset: 0, margin: 0, transform: "translate(calc(var(--mx) * 0.65px), calc(var(--my) * 0.65px))", transition: "transform .1s linear", userSelect: "none", whiteSpace: "nowrap" }}>
           <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88 }}>EDITA</span>
-          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1 }}>SHEQIRI (LATIFI)</span>
+          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1 }}>LATIFI SHEQIRI</span>
         </h1>
         <h1 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", margin: 0, transform: "translate(calc(var(--mx) * 0.2px), calc(var(--my) * 0.2px))", transition: "transform .12s linear", position: "relative", zIndex: 1, whiteSpace: "nowrap" }}>
           <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88, color: C.textPrimary }}>EDITA</span>
-          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1, WebkitTextStroke: `2px ${C.cyan}`, color: "transparent" }}>SHEQIRI (LATIFI)</span>
+          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1, WebkitTextStroke: `2px ${C.cyan}`, color: "transparent" }}>LATIFI SHEQIRI</span>
         </h1>
       </div>
 
       {/* Role */}
       <div style={{ opacity: vis ? 1 : 0, transform: vis ? "none" : "translateY(16px)", transition: "all .8s ease .3s", marginBottom: "1.6rem" }}>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.8rem,1.6vw,1rem)", color: C.textBody, letterSpacing: ".08em", lineHeight: 1.9 }}>
-          Independent Full Stack Engineer &amp; IT Consulting
+          Independent Full Stack Engineer &amp; Tech Lead | AI Engineer
         </div>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.72rem,1.3vw,.88rem)", color: C.textMuted, letterSpacing: ".06em" }}>
-          8+ years &nbsp;·&nbsp; B2B clients across Kosovo · Austria · Switzerland · Malta · Africa
+          8+ years &nbsp;·&nbsp; B2B clients across Kosovo · Germany · Switzerland · Austria · Czechia · Malta · UAE · Africa
         </div>
       </div>
 
@@ -791,7 +804,7 @@ function About() {
         <div style={{ position: "relative", aspectRatio: "4 / 5", borderRadius: 6, overflow: "hidden", border: `1px solid ${C.border}`, background: `linear-gradient(135deg, ${C.cyan}12, ${C.green}08)` }}>
           <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg,${C.cyan},${C.green})`, zIndex: 2 }} />
           {imgOk ? (
-            <img src="/edita.jpg?v=2" alt="Edita Sheqiri (Latifi) — Independent Full Stack Engineer & IT Consulting" loading="lazy" onError={() => setImgOk(false)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 18%" }} />
+            <img src="/edita.jpg?v=2" alt="Edita Latifi Sheqiri — Independent Full Stack Engineer & Tech Lead | AI Engineer" loading="lazy" onError={() => setImgOk(false)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 18%" }} />
           ) : (
             <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: ".6rem" }}>
               <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "4rem", color: C.textPrimary, letterSpacing: "-.03em" }}>ES<span style={{ color: C.cyan }}>.</span></div>
@@ -1024,9 +1037,9 @@ function Teaching() {
     <section ref={ref} aria-label="Teaching and credentials" style={{ ...sec, paddingTop: "2rem", paddingBottom: "2rem" }}>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: "2rem", borderTop: `1px solid ${C.border}`, borderBottom: `1px solid ${C.border}`, padding: "2.6rem 0", alignItems: "center", opacity: v ? 1 : 0, transform: v ? "none" : "translateY(18px)", transition: "all .6s ease" }}>
         <div>
-          <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "clamp(2rem,5vw,3rem)", color: C.green, lineHeight: 1 }}>80+ trained</div>
+          <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "clamp(2rem,5vw,3rem)", color: C.green, lineHeight: 1 }}>120+ trained</div>
           <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".92rem", color: C.textBody, lineHeight: 1.65, margin: ".8rem 0 0", maxWidth: 440 }}>
-            I've taught full-stack development to 80+ people (HTML, CSS, JavaScript, Node, React, APIs and databases) and mentored juniors into stronger engineers. Leading people is part of how I work, not a side note.
+            I've taught full-stack development to 120+ people (HTML, CSS, JavaScript, Node, React, APIs and databases) and mentored juniors into stronger engineers. Leading people is part of how I work, not a side note.
           </p>
         </div>
         <div>
@@ -1064,7 +1077,7 @@ function Writing() {
   const [ref, v] = useInView();
   return (
     <section id="writing" ref={ref} style={sec}>
-      <Label n="07" t="Writing" />
+      <Label n="08" t="Writing" />
       <H2>Notes on the <Ac>Craft</Ac></H2>
       <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".95rem", color: C.textBody, lineHeight: 1.7, maxWidth: 560, margin: "1.2rem 0 0" }}>
         Short pieces on how I actually build. The decisions behind the work, not the buzzwords.
@@ -1095,7 +1108,7 @@ function Faq() {
   const [ref, v] = useInView();
   return (
     <section id="faq" ref={ref} style={sec}>
-      <Label n="08" t="FAQ" />
+      <Label n="09" t="FAQ" />
       <H2>Good to <Ac>Know</Ac></H2>
       <div style={{ marginTop: "2.5rem", borderTop: `1px solid ${C.border}` }}>
         {FAQS.map((item, i) => <FaqItem key={item.q} item={item} i={i} v={v} />)}
@@ -1472,8 +1485,8 @@ const TESTIMONIALS = [
   {
     name: "G.U.",
     role: "Web Developer · MakerMinds Graduate",
-    text: "Trajnerja Edita Sheqiri (Latifi) nuk ka hezituar të ndajë njohuritë dhe eksperiencën e saj, duke ofruar këshilla të vlefshme gjatë çdo faze të trajnimit. Përvoja ka përmirësuar jo vetëm njohuritë e mia teknike, por edhe aftësitë në menaxhimin e projekteve dhe bashkëpunimin në ekip.",
-    en: "Trainer Edita Sheqiri (Latifi) never hesitated to share her knowledge and experience, offering valuable advice at every stage of the training. It improved not only my technical knowledge but also my project-management and teamwork skills.",
+    text: "Trajnerja Edita Latifi Sheqiri nuk ka hezituar të ndajë njohuritë dhe eksperiencën e saj, duke ofruar këshilla të vlefshme gjatë çdo faze të trajnimit. Përvoja ka përmirësuar jo vetëm njohuritë e mia teknike, por edhe aftësitë në menaxhimin e projekteve dhe bashkëpunimin në ekip.",
+    en: "Trainer Edita Latifi Sheqiri never hesitated to share her knowledge and experience, offering valuable advice at every stage of the training. It improved not only my technical knowledge but also my project-management and teamwork skills.",
     stars: 5,
     source: "MakerMinds · January 2024",
   },
@@ -1570,12 +1583,12 @@ function Testimonials() {
         <div style={{ background: C.bgCard, border: `1px solid ${C.border}`, borderRadius: 4, overflow: "hidden", position: "relative" }}>
           <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg,${C.green},${C.cyan})` }} />
           <div style={{ background: `linear-gradient(135deg,${C.green}12,${C.cyan}08)`, height: 180, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: "0.8rem", padding: "1.5rem" }}>
-            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "2.5rem", WebkitTextStroke: `1px ${C.green}55`, color: "transparent", letterSpacing: "-.02em", textAlign: "center" }}>80+</div>
+            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "2.5rem", WebkitTextStroke: `1px ${C.green}55`, color: "transparent", letterSpacing: "-.02em", textAlign: "center" }}>120+</div>
             <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".7rem", color: C.green, letterSpacing: ".15em", textTransform: "uppercase", textAlign: "center" }}>Students Trained</div>
           </div>
           <div style={{ padding: "1.2rem" }}>
             <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.green, letterSpacing: ".15em", textTransform: "uppercase", marginBottom: ".4rem" }}>Live Training Session</div>
-            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: ".9rem", color: C.textPrimary, marginBottom: ".3rem" }}>Edita Sheqiri (Latifi) · Trainer MMKS Web</div>
+            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: ".9rem", color: C.textPrimary, marginBottom: ".3rem" }}>Edita Latifi Sheqiri · Trainer MMKS Web</div>
             <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".82rem", color: C.textMuted }}>CSS, HTML &amp; JavaScript at MakerMinds, Kosovo.</div>
           </div>
         </div>
@@ -1585,6 +1598,110 @@ function Testimonials() {
 }
 
 /* ─── COMMAND PALETTE (⌘K) ──────────────────────────────────────────────── */
+/* ─── REFERENCES — from signed recommendation letters Edita holds ────────
+   Quotes are verbatim. Signatories are attributed by role + company only;
+   the letters themselves are not published (they carry referees' private
+   contact details). "Full letters on request" covers that.                */
+const REFERENCES = [
+  {
+    quote:
+      "Throughout our engagement, Edita has consistently delivered high-quality results, communicated with clarity and professionalism, and demonstrated the independence and reliability that define a strong external partner.",
+    name: "Fisnik Salihu",
+    who: "CEO & Owner",
+    company: "the eksperts gmbh",
+    place: "St. Gallen, Switzerland",
+    date: "July 2026",
+    color: C.cyan,
+  },
+  {
+    quote:
+      "Edita has consistently demonstrated an outstanding level of commitment, professionalism, and reliability. She takes ownership of her work, and can be fully relied upon to deliver on her commitments with care, integrity, and accountability.",
+    name: "Korab Qerkini",
+    who: "Founder & CEO",
+    company: "Smart Developers L.L.C.",
+    place: "Kosovo",
+    date: "2026",
+    color: C.green,
+  },
+  {
+    quote:
+      "Edita is highly professional, technically excellent, and consistently reliable. She understands our requirements quickly, communicates clearly, and delivers to a high standard.",
+    name: "Mark Sherri",
+    who: "CEO",
+    company: "MrBurger s.r.o.",
+    place: "Komunardů 1046/19, Holešovice, 170 00 Praha, Czech Republic",
+    date: "1 July 2026",
+    ref: "Ref: REC-2026-ESHEQIRI",
+    color: C.green,
+  },
+  {
+    quote:
+      "Edita is highly responsive and consistently anticipates my needs as company owner, making her a true partner rather than just a service contractor.",
+    name: "Patrick Mtolo",
+    who: "Owner",
+    company: "Muha Investments Pty Ltd · Orama Transport Pty Ltd",
+    place: "Plot 25, Off Kameza Road, Chileka, Blantyre, Malawi",
+    date: "23 July 2026",
+    color: C.cyan,
+  },
+];
+
+function RefCard({ r, i, v }) {
+  return (
+    <div
+      style={{
+        background: C.bgCard,
+        border: `1px solid ${C.border}`,
+        borderRadius: 4,
+        padding: "1.6rem",
+        display: "flex",
+        flexDirection: "column",
+        gap: "1rem",
+        position: "relative",
+        overflow: "hidden",
+        opacity: v ? 1 : 0,
+        transform: v ? "none" : "translateY(18px)",
+        transition: `all .6s ease ${i * 0.08}s`,
+      }}
+    >
+      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg,${r.color},transparent)` }} />
+      <div aria-hidden="true" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "2rem", color: r.color, opacity: 0.35, lineHeight: 1 }}>&ldquo;</div>
+      <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".92rem", color: C.textBody, lineHeight: 1.7, margin: 0, flex: 1 }}>
+        {r.quote}
+      </p>
+      <div style={{ borderTop: `1px solid ${C.border}`, paddingTop: ".9rem" }}>
+        <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1rem", color: C.textPrimary, letterSpacing: "-.01em" }}>{r.name}</div>
+        <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".68rem", color: r.color, letterSpacing: ".08em", marginTop: ".28rem" }}>{r.who}</div>
+        <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".82rem", color: C.textBody, marginTop: ".3rem", fontWeight: 500 }}>{r.company}</div>
+        <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".64rem", color: C.textDim, letterSpacing: ".04em", marginTop: ".35rem", lineHeight: 1.6 }}>
+          {r.place}
+          <br />
+          {r.date}
+          {r.ref ? ` · ${r.ref}` : ""}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function References() {
+  const [ref, v] = useInView(0.1);
+  return (
+    <section id="references" ref={ref} style={sec}>
+      <Label n="07" t="References" />
+      <H2>Letters of <Ac>Recommendation</Ac></H2>
+      <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".95rem", color: C.textMuted, lineHeight: 1.7, margin: "1rem 0 2.4rem", maxWidth: 620 }}>
+        Signed references from the companies I work with. Full letters on request.
+      </p>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", gap: "1.4rem" }}>
+        {REFERENCES.map((r, i) => (
+          <RefCard key={r.name} r={r} i={i} v={v} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function CommandPalette({ open, setOpen }) {
   const [q, setQ] = useState("");
   const [sel, setSel] = useState(0);
@@ -1642,7 +1759,7 @@ function CommandPalette({ open, setOpen }) {
 const CONTACT_LINKS = [
   { label: "Email", value: EMAIL, href: `mailto:${EMAIL}` },
   { label: "Phone", value: PHONE, href: "tel:+38349178050" },
-  { label: "LinkedIn", value: "linkedin.com/in/edita-latifi", href: LINKEDIN },
+  { label: "LinkedIn", value: "linkedin.com/in/edita-latifi-sheqiri", href: LINKEDIN },
   { label: "GitHub", value: "github.com/EditaLatifi", href: GITHUB },
   { label: "Book a call", value: "30-min intro · Calendly", href: CALENDLY },
 ];
@@ -1651,7 +1768,7 @@ function Contact() {
   const [ref, v] = useInView();
   return (
     <section id="contact" ref={ref} style={{ ...sec, paddingBottom: "8rem" }}>
-      <Label n="09" t="Contact" />
+      <Label n="10" t="Contact" />
       <H2>Let's <Ac>Build Something</Ac></H2>
       <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: "1rem", color: C.textBody, lineHeight: 1.7, maxWidth: 580, margin: "1.4rem 0 2.4rem" }}>
         I partner with teams who care about doing it properly, and I'm selective about where I put my energy.
@@ -1701,7 +1818,7 @@ function Footer() {
   return (
     <footer style={{ borderTop: `1px solid ${C.border}`, padding: "2.4rem clamp(1.5rem,6vw,6rem)", position: "relative", zIndex: 1, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
       <div>
-        <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1rem", color: C.textPrimary }}>EDITA SHEQIRI (LATIFI)<span style={{ color: C.cyan }}>.</span></div>
+        <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1rem", color: C.textPrimary }}>EDITA LATIFI SHEQIRI<span style={{ color: C.cyan }}>.</span></div>
         <a href={`mailto:${EMAIL}`} style={{ fontFamily: "'DM Mono',monospace", fontSize: ".68rem", color: C.textMuted, letterSpacing: ".04em", textDecoration: "none", transition: "color .2s" }}
           onMouseEnter={(e) => (e.currentTarget.style.color = C.cyan)}
           onMouseLeave={(e) => (e.currentTarget.style.color = C.textMuted)}
@@ -1717,10 +1834,10 @@ function Footer() {
       </div>
       <div style={{ textAlign: "right" }}>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".66rem", color: C.textMuted, letterSpacing: ".06em" }}>
-          Independent Full Stack Engineer &amp; IT Consultant
+          Independent Full Stack Engineer &amp; Tech Lead | AI Engineer
         </div>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.textDim, letterSpacing: ".06em", marginTop: 4 }}>
-          IT Consulting · Frontend &amp; Backend · React · Node · TypeScript · © 2026 Edita Sheqiri (Latifi)
+          AI &amp; Full Stack · Frontend &amp; Backend · React · Node · TypeScript · © 2026 Edita Latifi Sheqiri
         </div>
       </div>
     </footer>
@@ -1778,6 +1895,7 @@ export default function App() {
         <Teaching />
         <Projects />
         <Testimonials />
+        <References />
         <Writing />
         <Faq />
         <Contact />
