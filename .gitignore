@@ -14,3 +14,7 @@ dist-ssr/
 .DS_Store
 Thumbs.db
 branding/
+
+# Recommendation letters: contain referees private contact details.
+# Quoted on the site via the References section; the PDFs stay unpublished.
+letters-private/

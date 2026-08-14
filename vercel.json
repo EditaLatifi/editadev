@@ -2,5 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "buildCommand": "vite build && (vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender-ssr.mjs || true)",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/Edita-Latifi-CV.pdf", "destination": "/Edita-Latifi-Sheqiri-CV.pdf", "permanent": true }
+  ]
 }
