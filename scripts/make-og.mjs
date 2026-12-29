@@ -52,7 +52,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
     <h1>EDITA<span class="stroke surname">LATIFI</span></h1>
     <div class="role">Based in Mulhouse, France &middot; Saint-Louis &middot; Basel &middot; St. Gallen</div>
     <div class="stats">
-      <div class="stat"><div class="n">8+</div><div class="l">Years</div></div>
+      <div class="stat"><div class="n">9+</div><div class="l">Years</div></div>
       <div class="stat"><div class="n">25+</div><div class="l">Apps Delivered</div></div>
       <div class="stat"><div class="n">9+</div><div class="l">Countries</div></div>
       <div class="stat"><div class="n">120+</div><div class="l">Devs Trained</div></div>

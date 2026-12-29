@@ -374,7 +374,7 @@ const downloadCV = () => {
 };
 
 const STATS = [
-  { n: 8, suffix: "+", label: "Years Experience" },
+  { n: 9, suffix: "+", label: "Years Experience" },
   { n: 25, suffix: "+", label: "Apps Delivered" },
   { n: 9, suffix: "+", label: "Countries" },
   { n: 120, suffix: "+", label: "Developers Trained" },
@@ -769,7 +769,7 @@ function Hero({ ready }) {
           Based in Mulhouse, France &nbsp;·&nbsp; Saint-Louis · Basel · St. Gallen
         </div>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.72rem,1.3vw,.88rem)", color: C.textMuted, letterSpacing: ".06em" }}>
-          8+ years &nbsp;·&nbsp; B2B clients across Kosovo · Germany · Switzerland · Austria · Czechia · Malta · UAE · Africa
+          9+ years &nbsp;·&nbsp; B2B clients across Kosovo · Germany · Switzerland · Austria · Czechia · Malta · UAE · Africa
         </div>
       </div>
 

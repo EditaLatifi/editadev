@@ -3,7 +3,7 @@
 ### Full Stack Engineer & Tech Team Lead
 
 I build production web apps end to end and lead the teams that deliver them.
-8+ years across **Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE & Africa**.
+9+ years across **Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE & Africa**.
 
 I work closely with designers, product owners and QA, run code reviews, mentor
 developers, and get on a plane when it helps. Above all, I own what I build —
@@ -59,7 +59,7 @@ from the first line of code to the day it goes live.
 
 ### ⚡ By the numbers
 
-`8+ years`  ·  `25+ apps delivered`  ·  `9+ countries`  ·  `120+ developers trained`
+`9+ years`  ·  `25+ apps delivered`  ·  `9+ countries`  ·  `120+ developers trained`
 
 ---
 
