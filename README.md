@@ -59,7 +59,7 @@ from the first line of code to the day it goes live.
 
 ### ⚡ By the numbers
 
-`8+ years`  ·  `20+ apps delivered`  ·  `9+ countries`  ·  `120+ developers trained`
+`8+ years`  ·  `25+ apps delivered`  ·  `9+ countries`  ·  `120+ developers trained`
 
 ---
 

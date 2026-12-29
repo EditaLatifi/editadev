@@ -376,7 +376,7 @@ const downloadCV = () => {
 const STATS = [
   { n: 8, suffix: "+", label: "Years Experience" },
   { n: 25, suffix: "+", label: "Apps Delivered" },
-  { n: 8, suffix: "+", label: "Countries" },
+  { n: 9, suffix: "+", label: "Countries" },
   { n: 120, suffix: "+", label: "Developers Trained" },
 ];
 
@@ -609,7 +609,7 @@ const BOOT = [
   { t: "INITIALISING...", d: 0, c: C.textMuted },
   { t: "LOADING PROFILE: EDITA_LATIFI.DAT", d: 450, c: C.cyan },
   { t: "STACK: FULL STACK + TECH LEAD · VERIFIED", d: 950, c: C.green },
-  { t: "RECORD: 8+ YEARS · 8+ COUNTRIES · 25+ APPS", d: 1450, c: C.green },
+  { t: `RECORD: ${STATS[0].n}+ YEARS · ${STATS[2].n}+ COUNTRIES · ${STATS[1].n}+ APPS`, d: 1450, c: C.green },
   { t: "▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%", d: 2000, c: C.cyan },
   { t: "READY.", d: 2500, c: C.textPrimary },
 ];
