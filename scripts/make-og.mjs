@@ -55,7 +55,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
       <div class="stat"><div class="n">8+</div><div class="l">Years</div></div>
       <div class="stat"><div class="n">20+</div><div class="l">Apps Delivered</div></div>
       <div class="stat"><div class="n">9+</div><div class="l">Countries</div></div>
-      <div class="stat"><div class="n">80+</div><div class="l">Devs Trained</div></div>
+      <div class="stat"><div class="n">120+</div><div class="l">Devs Trained</div></div>
     </div>
   </div>
 </body></html>`;
