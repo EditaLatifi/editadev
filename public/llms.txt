@@ -1,0 +1,30 @@
+# Edita Latifi
+
+> Independent full stack engineer, tech lead and AI engineer based in Mulhouse, France. Works around Saint-Louis, Basel and St. Gallen, and remotely with B2B clients across Europe, the UAE and Africa. 8+ years of experience, 120+ developers trained.
+
+## Services
+
+- Full stack product development, end to end: React, Next.js, Vue, Nuxt, Node.js, Nest.js, TypeScript, PHP/Laravel, PostgreSQL, Docker
+- Tech leadership: architecture, code review, mentoring, sprint planning
+- AI features and automation: AI agents, LLM integration (OpenAI, Claude), n8n workflows
+
+## Current and recent work
+
+- Sandan AI (Dubai, UAE, remote): Senior Full Stack Engineer, Tech Lead and AI Engineer, since July 2026
+- InForm Fitnessclub AG (Pratteln, Switzerland, remote): Full Stack Engineer on a multi-tenant gym management SaaS, since August 2026
+- the eksperts gmbh (St. Gallen, Switzerland, remote): Full Stack Engineer and Tech Team Lead since March 2023, independent B2B consultant since December 2025
+- MrBurger s.r.o. (Prague, Czech Republic, remote): website, POS and the Loyalito loyalty platform, since 2025
+- Ringana (Austria, remote, via Smart Developers): Full Stack Engineer, September 2025 to August 2026
+
+## Links
+
+- [Portfolio](https://www.edita.dev/): projects, experience, references and FAQ
+- [CV (PDF, French and English)](https://www.edita.dev/Edita-Latifi-CV-2026.pdf)
+- [LinkedIn](https://www.linkedin.com/in/edita-latifi)
+- [GitHub](https://github.com/EditaLatifi)
+- [Book a 30-minute call](https://calendly.com/editalatifi1996/30min)
+
+## Contact
+
+- Email: editalatifi1996@gmail.com
+- Languages: Albanian (native), English (full professional)

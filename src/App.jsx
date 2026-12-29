@@ -198,7 +198,7 @@ const PROJECTS = [
 
 /* ─── ABOUT / LANGUAGES ─────────────────────────────────────────────────── */
 const ABOUT_PARAS = [
-  "I'm Edita. An independent full stack engineer, tech lead and IT consultant based in Podujevë, Kosovo, working with B2B clients across Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE, and Africa.",
+  "I'm Edita Latifi, an independent full stack engineer, tech lead and AI engineer based in Mulhouse, France. I work around Saint-Louis, Basel and St. Gallen, and with B2B clients across Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE, and Africa.",
   "I write code every day, and I work closely with each client's team through dailies, sprint planning, code reviews and workshops. I collaborate with designers, product owners, QA and DevOps, help test tickets before they're merged, and keep an eye on hotfixes through releases, while running my own independent practice. Most of it is remote, and I'm open to relocating if a client needs me on-site.",
   "I work hard, and I do it honestly. I take a project from the first line of code to the day it goes live, and I own it the whole way. I care where I put that work, so I'm picky about the teams I say yes to.",
 ];
@@ -215,7 +215,7 @@ const BRINGS = [
 /* Playful reputation tags the team gave her. */
 const KNOWN_AS = ["The Pixel-Perfect Lady", "The Energy", "The Reminder"];
 
-const WORKS_ACROSS = ["Kosovo", "Germany", "Switzerland", "Austria", "Czechia", "Malta", "UAE", "Africa"];
+const WORKS_ACROSS = ["France", "Kosovo", "Germany", "Switzerland", "Austria", "Czechia", "Malta", "UAE", "Africa"];
 
 const LANGUAGES = [
   { name: "Albanian", level: "Native" },
@@ -292,6 +292,7 @@ const BUILDING = [
 
 /* ─── FAQ ───────────────────────────────────────────────────────────────── */
 const FAQS = [
+  { q: "Where are you based?", a: "I live in Mulhouse, France, close to the Swiss and German borders. I work around Saint-Louis, Basel and St. Gallen, and remotely with clients across Europe, the UAE and Africa." },
   { q: "Do you work remotely?", a: "Yes. I work remotely day to day, and I'm open to relocating if a client needs me on-site. I already work with B2B clients across Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE, and Africa." },
   { q: "How do you usually work with teams?", a: "On contract, embedded in the team, either building hands-on as a full-stack engineer or leading as a tech lead. I take on a few teams at a time so each one gets real attention." },
   { q: "What's your stack?", a: "React and Next.js, Vue and Nuxt, Node and Nest.js, PostgreSQL, TypeScript, Docker. I'm comfortable picking up your stack too. The principles carry over." },
@@ -299,6 +300,18 @@ const FAQS = [
   { q: "Do you lead teams or build hands-on?", a: "Both, every day. I write production code daily and I'm in the dailies, sprint planning, code reviews and workshops. I help QA when a ticket is being tested, setting it up and checking it through to merge and done. I keep an eye on hotfixes during releases, and work closely with DevOps." },
   { q: "What languages do you work in?", a: "Albanian natively and English at a full professional level. Standups, docs, and client calls all run in English." },
 ];
+
+/* Generated from FAQS so the structured data always matches the visible copy. */
+const FAQ_JSONLD = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.edita.dev/#faq",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+}).replace(/</g, "\\u003c");
 
 /* ─── WRITING / NOTES (drafts — Edita to review & edit) ─────────────────── */
 const NOTES = [
@@ -737,12 +750,12 @@ function Hero({ ready }) {
 
       {/* Name */}
       <div style={{ position: "relative", marginBottom: "2rem", opacity: vis ? 1 : 0, transform: vis ? "none" : "scale(.9)", transition: "all .9s cubic-bezier(.16,1,.3,1) .05s" }}>
-        <h1 aria-hidden="true" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", WebkitTextStroke: `1px ${C.cyan}1a`, color: "transparent", position: "absolute", inset: 0, margin: 0, transform: "translate(calc(var(--mx) * 0.65px), calc(var(--my) * 0.65px))", transition: "transform .1s linear", userSelect: "none", whiteSpace: "nowrap" }}>
-          <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88 }}>EDITA</span>
+        <div aria-hidden="true" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", WebkitTextStroke: `1px ${C.cyan}1a`, color: "transparent", position: "absolute", inset: 0, margin: 0, transform: "translate(calc(var(--mx) * 0.65px), calc(var(--my) * 0.65px))", transition: "transform .1s linear", userSelect: "none", whiteSpace: "nowrap" }}>
+          <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88 }}>EDITA</span>{" "}
           <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1 }}>LATIFI</span>
-        </h1>
+        </div>
         <h1 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", margin: 0, transform: "translate(calc(var(--mx) * 0.2px), calc(var(--my) * 0.2px))", transition: "transform .12s linear", position: "relative", zIndex: 1, whiteSpace: "nowrap" }}>
-          <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88, color: C.textPrimary }}>EDITA</span>
+          <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88, color: C.textPrimary }}>EDITA</span>{" "}
           <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1, WebkitTextStroke: `2px ${C.cyan}`, color: "transparent" }}>LATIFI</span>
         </h1>
       </div>
@@ -751,6 +764,9 @@ function Hero({ ready }) {
       <div style={{ opacity: vis ? 1 : 0, transform: vis ? "none" : "translateY(16px)", transition: "all .8s ease .3s", marginBottom: "1.6rem" }}>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.8rem,1.6vw,1rem)", color: C.textBody, letterSpacing: ".08em", lineHeight: 1.9 }}>
           Independent Full Stack Engineer &amp; Tech Lead | AI Engineer
+        </div>
+        <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.72rem,1.3vw,.88rem)", color: C.textMuted, letterSpacing: ".06em" }}>
+          Based in Mulhouse, France &nbsp;·&nbsp; Saint-Louis · Basel · St. Gallen
         </div>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: "clamp(.72rem,1.3vw,.88rem)", color: C.textMuted, letterSpacing: ".06em" }}>
           8+ years &nbsp;·&nbsp; B2B clients across Kosovo · Germany · Switzerland · Austria · Czechia · Malta · UAE · Africa
@@ -808,7 +824,7 @@ function About() {
           ) : (
             <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: ".6rem" }}>
               <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "4rem", color: C.textPrimary, letterSpacing: "-.03em" }}>EL<span style={{ color: C.cyan }}>.</span></div>
-              <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.textDim, letterSpacing: ".18em", textTransform: "uppercase" }}>Podujevë, Kosovo</div>
+              <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.textDim, letterSpacing: ".18em", textTransform: "uppercase" }}>Mulhouse, France</div>
             </div>
           )}
         </div>
@@ -1108,6 +1124,7 @@ function Faq() {
   const [ref, v] = useInView();
   return (
     <section id="faq" ref={ref} style={sec}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: FAQ_JSONLD }} />
       <Label n="09" t="FAQ" />
       <H2>Good to <Ac>Know</Ac></H2>
       <div style={{ marginTop: "2.5rem", borderTop: `1px solid ${C.border}` }}>
@@ -1773,7 +1790,7 @@ function Contact() {
         I partner with teams who care about doing it properly, and I'm selective about where I put my energy.
         If you're building something that deserves to be owned end to end, tell me about it.
         <br />
-        <span style={{ fontFamily: "'DM Mono',monospace", fontSize: ".8rem", color: C.textMuted }}>Based in Podujevë, Kosovo · Working with teams worldwide</span>
+        <span style={{ fontFamily: "'DM Mono',monospace", fontSize: ".8rem", color: C.textMuted }}>Based in Mulhouse, France · Saint-Louis · Basel · St. Gallen · Remote worldwide</span>
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginBottom: "3rem", opacity: v ? 1 : 0, transform: v ? "none" : "translateY(18px)", transition: "all .6s ease" }}>
