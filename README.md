@@ -3,7 +3,7 @@
 ### Full Stack Engineer & Tech Team Lead
 
 I build production web apps end to end and lead the teams that deliver them.
-8+ years across **Austria, Switzerland, Germany & Kosovo**.
+8+ years across **Kosovo, Germany, Switzerland, Austria, Czechia, Malta, the UAE & Africa**.
 
 I work closely with designers, product owners and QA, run code reviews, mentor
 developers, and get on a plane when it helps. Above all, I own what I build —
