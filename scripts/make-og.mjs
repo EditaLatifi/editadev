@@ -49,7 +49,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
   ${photo ? `<img class="photo" src="${photo}" /><div class="photo-fade"></div>` : ""}
   <div class="content">
     <div class="kicker">Independent Full Stack Engineer &middot; IT Consulting</div>
-    <h1>EDITA<span class="stroke surname">SHEQIRI (LATIFI)</span></h1>
+    <h1>EDITA<span class="stroke surname">LATIFI</span></h1>
     <div class="role">8+ years &middot; B2B clients across Kosovo &middot; Austria &middot; Switzerland &middot; Malta &middot; Africa</div>
     <div class="stats">
       <div class="stat"><div class="n">8+</div><div class="l">Years</div></div>

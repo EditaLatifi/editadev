@@ -4,6 +4,7 @@
   "buildCommand": "vite build && (vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender-ssr.mjs || true)",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/Edita-Latifi-CV.pdf", "destination": "/Edita-Latifi-Sheqiri-CV.pdf", "permanent": true }
+    { "source": "/Edita-Latifi-CV.pdf", "destination": "/Edita-Latifi-CV-2026.pdf", "permanent": false },
+    { "source": "/Edita-Latifi-Sheqiri-CV.pdf", "destination": "/Edita-Latifi-CV-2026.pdf", "permanent": false }
   ]
 }

@@ -342,10 +342,10 @@ const NOTES = [
 ];
 
 /* ─── CONTACT / IDENTITY CONSTANTS ──────────────────────────────────────── */
-const CV_URL = "/Edita-Latifi-Sheqiri-CV.pdf";
+const CV_URL = "/Edita-Latifi-CV-2026.pdf";
 const EMAIL = "editalatifi1996@gmail.com";
 const PHONE = "+383 49 178 050";
-const LINKEDIN = "https://www.linkedin.com/in/edita-latifi-sheqiri";
+const LINKEDIN = "https://www.linkedin.com/in/edita-latifi";
 const GITHUB = "https://github.com/EditaLatifi";
 const GITHUB_REPO = "https://github.com/EditaLatifi/editadev";
 const CALENDLY = "https://calendly.com/editalatifi1996/30min";
@@ -354,7 +354,7 @@ const scrollToId = (id) => document.getElementById(id)?.scrollIntoView({ behavio
 const downloadCV = () => {
   const a = document.createElement("a");
   a.href = CV_URL;
-  a.download = "Edita-Latifi-Sheqiri-CV.pdf";
+  a.download = "Edita-Latifi-CV.pdf";
   document.body.appendChild(a);
   a.click();
   a.remove();
@@ -594,7 +594,7 @@ function ParticleCanvas({ explode, onExplodeDone, reduced }) {
 /* ─── TERMINAL (intro gate — skippable) ─────────────────────────────────── */
 const BOOT = [
   { t: "INITIALISING...", d: 0, c: C.textMuted },
-  { t: "LOADING PROFILE: EDITA_LATIFI_SHEQIRI.DAT", d: 450, c: C.cyan },
+  { t: "LOADING PROFILE: EDITA_LATIFI.DAT", d: 450, c: C.cyan },
   { t: "STACK: FULL STACK + TECH LEAD · VERIFIED", d: 950, c: C.green },
   { t: "RECORD: 8+ YEARS · 8+ COUNTRIES · 25+ APPS", d: 1450, c: C.green },
   { t: "▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%", d: 2000, c: C.cyan },
@@ -663,7 +663,7 @@ function Nav({ onOpenPalette }) {
   }, []);
   return (
     <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 30, height: 64, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 clamp(1rem,5vw,5rem)", background: scrolled ? `${C.bg}f0` : "transparent", backdropFilter: scrolled ? "blur(20px)" : "none", borderBottom: scrolled ? `1px solid ${C.border}` : "none", transition: "all .4s" }}>
-      <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top" style={{ background: "none", border: "none", cursor: "pointer", fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1.1rem", letterSpacing: ".05em", color: C.textPrimary }}>ES<span style={{ color: C.cyan }}>.</span></button>
+      <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top" style={{ background: "none", border: "none", cursor: "pointer", fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1.1rem", letterSpacing: ".05em", color: C.textPrimary }}>EL<span style={{ color: C.cyan }}>.</span></button>
       <div style={{ display: "flex", gap: "clamp(1rem,3vw,2rem)", alignItems: "center" }}>
         <div className="nav-links" style={{ display: "flex", gap: "clamp(1rem,3vw,2rem)", alignItems: "center" }}>
           {["About", "Now", "Services", "Experience", "Projects", "References", "Contact"].map((s) => (
@@ -739,11 +739,11 @@ function Hero({ ready }) {
       <div style={{ position: "relative", marginBottom: "2rem", opacity: vis ? 1 : 0, transform: vis ? "none" : "scale(.9)", transition: "all .9s cubic-bezier(.16,1,.3,1) .05s" }}>
         <h1 aria-hidden="true" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", WebkitTextStroke: `1px ${C.cyan}1a`, color: "transparent", position: "absolute", inset: 0, margin: 0, transform: "translate(calc(var(--mx) * 0.65px), calc(var(--my) * 0.65px))", transition: "transform .1s linear", userSelect: "none", whiteSpace: "nowrap" }}>
           <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88 }}>EDITA</span>
-          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1 }}>LATIFI SHEQIRI</span>
+          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1 }}>LATIFI</span>
         </h1>
         <h1 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, letterSpacing: "-.03em", margin: 0, transform: "translate(calc(var(--mx) * 0.2px), calc(var(--my) * 0.2px))", transition: "transform .12s linear", position: "relative", zIndex: 1, whiteSpace: "nowrap" }}>
           <span style={{ display: "block", fontSize: "clamp(4rem,13vw,11rem)", lineHeight: 0.88, color: C.textPrimary }}>EDITA</span>
-          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1, WebkitTextStroke: `2px ${C.cyan}`, color: "transparent" }}>LATIFI SHEQIRI</span>
+          <span style={{ display: "block", fontSize: "clamp(1.5rem,5.5vw,4.2rem)", lineHeight: 1, WebkitTextStroke: `2px ${C.cyan}`, color: "transparent" }}>LATIFI</span>
         </h1>
       </div>
 
@@ -804,10 +804,10 @@ function About() {
         <div style={{ position: "relative", aspectRatio: "4 / 5", borderRadius: 6, overflow: "hidden", border: `1px solid ${C.border}`, background: `linear-gradient(135deg, ${C.cyan}12, ${C.green}08)` }}>
           <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg,${C.cyan},${C.green})`, zIndex: 2 }} />
           {imgOk ? (
-            <img src="/edita.jpg?v=2" alt="Edita Latifi Sheqiri — Independent Full Stack Engineer & Tech Lead | AI Engineer" loading="lazy" onError={() => setImgOk(false)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 18%" }} />
+            <img src="/edita.jpg?v=2" alt="Edita Latifi — Independent Full Stack Engineer & Tech Lead | AI Engineer" loading="lazy" onError={() => setImgOk(false)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 18%" }} />
           ) : (
             <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: ".6rem" }}>
-              <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "4rem", color: C.textPrimary, letterSpacing: "-.03em" }}>ES<span style={{ color: C.cyan }}>.</span></div>
+              <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "4rem", color: C.textPrimary, letterSpacing: "-.03em" }}>EL<span style={{ color: C.cyan }}>.</span></div>
               <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.textDim, letterSpacing: ".18em", textTransform: "uppercase" }}>Podujevë, Kosovo</div>
             </div>
           )}
@@ -1485,8 +1485,8 @@ const TESTIMONIALS = [
   {
     name: "G.U.",
     role: "Web Developer · MakerMinds Graduate",
-    text: "Trajnerja Edita Latifi Sheqiri nuk ka hezituar të ndajë njohuritë dhe eksperiencën e saj, duke ofruar këshilla të vlefshme gjatë çdo faze të trajnimit. Përvoja ka përmirësuar jo vetëm njohuritë e mia teknike, por edhe aftësitë në menaxhimin e projekteve dhe bashkëpunimin në ekip.",
-    en: "Trainer Edita Latifi Sheqiri never hesitated to share her knowledge and experience, offering valuable advice at every stage of the training. It improved not only my technical knowledge but also my project-management and teamwork skills.",
+    text: "Trajnerja Edita Latifi nuk ka hezituar të ndajë njohuritë dhe eksperiencën e saj, duke ofruar këshilla të vlefshme gjatë çdo faze të trajnimit. Përvoja ka përmirësuar jo vetëm njohuritë e mia teknike, por edhe aftësitë në menaxhimin e projekteve dhe bashkëpunimin në ekip.",
+    en: "Trainer Edita Latifi never hesitated to share her knowledge and experience, offering valuable advice at every stage of the training. It improved not only my technical knowledge but also my project-management and teamwork skills.",
     stars: 5,
     source: "MakerMinds · January 2024",
   },
@@ -1588,7 +1588,7 @@ function Testimonials() {
           </div>
           <div style={{ padding: "1.2rem" }}>
             <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.green, letterSpacing: ".15em", textTransform: "uppercase", marginBottom: ".4rem" }}>Live Training Session</div>
-            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: ".9rem", color: C.textPrimary, marginBottom: ".3rem" }}>Edita Latifi Sheqiri · Trainer MMKS Web</div>
+            <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 700, fontSize: ".9rem", color: C.textPrimary, marginBottom: ".3rem" }}>Edita Latifi · Trainer MMKS Web</div>
             <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".82rem", color: C.textMuted }}>CSS, HTML &amp; JavaScript at MakerMinds, Kosovo.</div>
           </div>
         </div>
@@ -1631,7 +1631,6 @@ const REFERENCES = [
     company: "MrBurger s.r.o.",
     place: "Komunardů 1046/19, Holešovice, 170 00 Praha, Czech Republic",
     date: "1 July 2026",
-    ref: "Ref: REC-2026-ESHEQIRI",
     color: C.green,
   },
   {
@@ -1759,7 +1758,7 @@ function CommandPalette({ open, setOpen }) {
 const CONTACT_LINKS = [
   { label: "Email", value: EMAIL, href: `mailto:${EMAIL}` },
   { label: "Phone", value: PHONE, href: "tel:+38349178050" },
-  { label: "LinkedIn", value: "linkedin.com/in/edita-latifi-sheqiri", href: LINKEDIN },
+  { label: "LinkedIn", value: "linkedin.com/in/edita-latifi", href: LINKEDIN },
   { label: "GitHub", value: "github.com/EditaLatifi", href: GITHUB },
   { label: "Book a call", value: "30-min intro · Calendly", href: CALENDLY },
 ];
@@ -1818,7 +1817,7 @@ function Footer() {
   return (
     <footer style={{ borderTop: `1px solid ${C.border}`, padding: "2.4rem clamp(1.5rem,6vw,6rem)", position: "relative", zIndex: 1, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem" }}>
       <div>
-        <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1rem", color: C.textPrimary }}>EDITA LATIFI SHEQIRI<span style={{ color: C.cyan }}>.</span></div>
+        <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1rem", color: C.textPrimary }}>EDITA LATIFI<span style={{ color: C.cyan }}>.</span></div>
         <a href={`mailto:${EMAIL}`} style={{ fontFamily: "'DM Mono',monospace", fontSize: ".68rem", color: C.textMuted, letterSpacing: ".04em", textDecoration: "none", transition: "color .2s" }}
           onMouseEnter={(e) => (e.currentTarget.style.color = C.cyan)}
           onMouseLeave={(e) => (e.currentTarget.style.color = C.textMuted)}
@@ -1837,7 +1836,7 @@ function Footer() {
           Independent Full Stack Engineer &amp; Tech Lead | AI Engineer
         </div>
         <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".62rem", color: C.textDim, letterSpacing: ".06em", marginTop: 4 }}>
-          AI &amp; Full Stack · Frontend &amp; Backend · React · Node · TypeScript · © 2026 Edita Latifi Sheqiri
+          AI &amp; Full Stack · Frontend &amp; Backend · React · Node · TypeScript · © 2026 Edita Latifi
         </div>
       </div>
     </footer>
