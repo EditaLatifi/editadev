@@ -417,9 +417,9 @@ function Label({ n, t }) {
   );
 }
 
-function H2({ children, nm }) {
+function H2({ children, nm, long }) {
   return (
-    <h2 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "clamp(2rem,5vw,3.2rem)", color: C.textPrimary, margin: nm ? 0 : "0 0 .3rem", lineHeight: 1.05, letterSpacing: "-.025em" }}>
+    <h2 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: long ? "clamp(1rem,5.8vw,3.2rem)" : "clamp(2rem,5vw,3.2rem)", color: C.textPrimary, margin: nm ? 0 : "0 0 .3rem", lineHeight: 1.05, letterSpacing: "-.025em" }}>
       {children}
     </h2>
   );
@@ -608,7 +608,7 @@ function ParticleCanvas({ explode, onExplodeDone, reduced }) {
 const BOOT = [
   { t: "INITIALISING...", d: 0, c: C.textMuted },
   { t: "LOADING PROFILE: EDITA_LATIFI.DAT", d: 450, c: C.cyan },
-  { t: "STACK: FULL STACK + TECH LEAD · VERIFIED", d: 950, c: C.green },
+  { t: "STACK: FULL STACK + TECH LEAD + AI · VERIFIED", d: 950, c: C.green },
   { t: `RECORD: ${STATS[0].n}+ YEARS · ${STATS[2].n}+ COUNTRIES · ${STATS[1].n}+ APPS`, d: 1450, c: C.green },
   { t: "▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%", d: 2000, c: C.cyan },
   { t: "READY.", d: 2500, c: C.textPrimary },
@@ -1243,8 +1243,8 @@ function CaseStudy({ cs, i }) {
           {cs.metrics && (
             <div style={{ display: "flex", flexWrap: "wrap", gap: ".6rem", margin: "0 0 1.3rem" }}>
               {cs.metrics.map((m) => (
-                <div key={m.l} style={{ flex: "1 1 0", minWidth: 92, background: `${C.cyan}08`, border: `1px solid ${C.border}`, borderRadius: 4, padding: ".7rem .8rem" }}>
-                  <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1.25rem", color: C.cyan, lineHeight: 1, letterSpacing: "-.01em" }}>{m.v}</div>
+                <div key={m.l} style={{ flex: "1 1 0", minWidth: "min-content", background: `${C.cyan}08`, border: `1px solid ${C.border}`, borderRadius: 4, padding: ".7rem .8rem" }}>
+                  <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: "1.25rem", color: C.cyan, lineHeight: 1, letterSpacing: "-.01em", whiteSpace: "nowrap" }}>{m.v}</div>
                   <div style={{ fontFamily: "'DM Mono',monospace", fontSize: ".58rem", color: C.textMuted, letterSpacing: ".08em", textTransform: "uppercase", marginTop: ".35rem", lineHeight: 1.3 }}>{m.l}</div>
                 </div>
               ))}
@@ -1705,7 +1705,7 @@ function References() {
   return (
     <section id="references" ref={ref} style={sec}>
       <Label n="07" t="References" />
-      <H2>Letters of <Ac>Recommendation</Ac></H2>
+      <H2 long>Letters of <Ac>Recommendation</Ac></H2>
       <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: ".95rem", color: C.textMuted, lineHeight: 1.7, margin: "1rem 0 2.4rem", maxWidth: 620 }}>
         Signed references from the companies I work with. Full letters on request.
       </p>
@@ -1806,7 +1806,7 @@ function Contact() {
         >✉ Email Me</a>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: "1.2rem" }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(300px,100%),1fr))", gap: "1.2rem" }}>
         {CONTACT_LINKS.map((l, i) => (
           <a key={l.label} href={l.href} target={l.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer"
             style={{
